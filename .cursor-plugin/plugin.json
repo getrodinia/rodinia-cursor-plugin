@@ -1,7 +1,7 @@
 {
   "name": "rodinia",
   "displayName": "Rodinia",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "minClientVersions": {
     "cursor": "3.13.0"
   },
@@ -18,16 +18,5 @@
   "category": "integrations",
   "tags": ["marketing","analytics","ads","ecommerce","mcp"],
   "skills": "./skills/",
-  "variables": {
-    "type": "object",
-    "properties": {
-      "RODINIA_CONNECTOR_KEY": {
-        "type": "string",
-        "title": "Rodinia connector key",
-        "description": "In Rodinia, open Connect AI and make a connector link. Paste only the part after /mcp/. It starts with rdn_."
-      }
-    },
-    "required": ["RODINIA_CONNECTOR_KEY"]
-  },
   "mcpServers": "./mcp.json"
 }

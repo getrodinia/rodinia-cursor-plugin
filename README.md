@@ -16,30 +16,24 @@ You need:
 ## Install
 
 1. In Cursor, open **Customize**, search for **Rodinia** and install it.
-2. In Rodinia, open **Connect AI** and make a connector link. Copy it right away, because it's shown once.
-3. Your link looks like `https://getrodinia.com/mcp/rdn_...`. Copy only the part after `/mcp/`. That's your connector key.
-4. In Cursor's plugin settings, open **Configure** for Rodinia and paste the key into **Rodinia connector key**. On a team plan, an admin may need to do this.
-
-Then ask: **"What's connected to my Rodinia workspace?"**
+2. When Cursor first uses Rodinia, it asks you to sign in to Rodinia and approve access. Sign in with your Rodinia account and pick the brand you want Cursor to use. You don't need to paste a connector key.
+3. Ask: **"What's connected to my Rodinia workspace?"**
 
 ### Set it up by hand
 
-If you can't set plugin variables, skip the plugin's server and add this to `~/.cursor/mcp.json`:
+If you'd rather add the server without the plugin, add this to `~/.cursor/mcp.json`:
 
 ```json
 {
   "mcpServers": {
     "rodinia": {
-      "url": "https://getrodinia.com/mcp",
-      "headers": {
-        "Authorization": "Bearer ${env:RODINIA_CONNECTOR_KEY}"
-      }
+      "url": "https://getrodinia.com/mcp"
     }
   }
 }
 ```
 
-Set `RODINIA_CONNECTOR_KEY` as an environment variable on your computer, then restart Cursor. Never commit your key.
+Then sign in to Rodinia when Cursor asks. The server uses Streamable HTTP and OAuth 2.1.
 
 ## Things to ask
 
@@ -67,8 +61,8 @@ You only see tools for the apps you've connected and your plan includes. The ser
 
 | File | Purpose |
 | --- | --- |
-| `.cursor-plugin/plugin.json` | Plugin details and the one setting it needs |
-| `mcp.json` | The address of Rodinia's server. Contains no key |
+| `.cursor-plugin/plugin.json` | Plugin details |
+| `mcp.json` | The address of Rodinia's server. Contains no key or password |
 | `skills/rodinia-performance-report` | How to report numbers without double counting sales |
 | `skills/rodinia-safe-changes` | How to suggest a change and wait for approval |
 
@@ -76,9 +70,9 @@ The plugin runs no code on your computer. It has no scripts, hooks or binaries.
 
 ## Security and privacy
 
-- **Your key works like a password.** Anyone who has it can read that brand's connected data and suggest changes. If your brand allows approval in chat, they could approve changes too. Keep it out of code, screenshots and chat.
-- **One key covers one brand.** It can't open your other brands.
-- **To cut off access,** delete the link in **Connect AI**. You can also pause all AI access from your Rodinia dashboard.
+- **Sign-in:** access uses Rodinia's OAuth 2.1 sign-in. You approve access on Rodinia's own page, and the plugin never sees your password.
+- **One connection covers one brand.** It can't open your other brands.
+- **To cut off access,** remove Cursor's access in Rodinia, or pause all AI access from your Rodinia dashboard.
 - **Where data goes:** when you ask a question, the results go from Rodinia to Cursor and the AI model you picked there.
 - **Approvals:** new brands approve changes in Rodinia's Approvals tab, outside the chat.
 
@@ -88,7 +82,7 @@ Read the [Privacy Policy](https://getrodinia.com/privacy/) and [Terms](https://g
 
 | What you see | What to do |
 | --- | --- |
-| "Missing or revoked connector link" (401) | Check that you pasted only the part starting with `rdn_`, with no spaces. If the link was deleted, make a new one |
+| Cursor asks you to sign in again | Your Rodinia sign-in expired or was removed. Sign in to Rodinia again when Cursor asks |
 | "Doesn't have an active plan" | Start a plan or trial in Rodinia |
 | "AI access to this workspace is paused" | Turn AI access back on in your Rodinia dashboard |
 | An app's tools are missing | Connect the app in Rodinia, then restart the server in Cursor |

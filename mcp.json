@@ -2,10 +2,7 @@
   "mcpServers": {
     "rodinia": {
       "type": "http",
-      "url": "https://getrodinia.com/mcp",
-      "headers": {
-        "Authorization": "Bearer ${RODINIA_CONNECTOR_KEY}"
-      }
+      "url": "https://getrodinia.com/mcp"
     }
   }
 }
