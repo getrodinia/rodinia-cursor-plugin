@@ -5,7 +5,7 @@
   "minClientVersions": {
     "cursor": "3.13.0"
   },
-  "description": "Ask about your ads, store sales, email and profit in one place. Suggested ad changes wait for your approval.",
+  "description": "Ask about your ads, store sales, email and profit in one place. Suggested ad changes wait for your approval. You need a Rodinia account with an active plan or trial.",
   "author": {
     "name": "Rodinia LLC",
     "email": "support@getrodinia.com"
