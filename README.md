@@ -11,7 +11,7 @@ Rodinia can also suggest ad changes, like pausing a campaign or changing a budge
 You need:
 
 - A Rodinia account with an active plan or trial. See [pricing](https://getrodinia.com/#pricing-plans).
-- At least one app connected in Rodinia, such as Google Ads, Google Analytics, Search Console, Meta Ads, Shopify, Klaviyo or QuickBooks. Which apps you can connect depends on your plan.
+- At least one app connected in Rodinia, such as Google Ads, Google Analytics, Search Console, Meta Ads, Klaviyo or QuickBooks. Which apps you can connect depends on your plan. Shopify is coming soon.
 
 ## Install
 
@@ -38,7 +38,7 @@ Then sign in to Rodinia when Cursor asks. The server uses Streamable HTTP and OA
 ## Things to ask
 
 - "How did my ads do last week compared with the week before?"
-- "Compare Google and Meta spend with my Shopify sales this month."
+- "Compare Google and Meta spend this month."
 - "Which search terms wasted the most money in the last 30 days?"
 - "What was my net profit last month?"
 - "Suggest a new budget for my best campaign and show me before anything changes."
@@ -50,7 +50,7 @@ Then sign in to Rodinia when Cursor asks. The server uses Streamable HTTP and OA
 | Status | Connected apps, accounts in use and changes waiting for approval |
 | Ads | Campaign results, search terms and channel comparisons |
 | Website | Google Analytics reports and Search Console searches |
-| Store and email | Shopify sales and top products, Klaviyo campaign and flow reports |
+| Email | Klaviyo campaign and flow reports |
 | Accounting | QuickBooks profit and loss and balance sheet, read-only |
 | Changes | Suggested budget, pause and restart changes, and Google Ads negative keywords. All need approval |
 | Lab | Tests that measure whether a change helped |
